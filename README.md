@@ -46,6 +46,7 @@ glyphtoy/
 │       └── test/
 ├── build.gradle.kts
 ├── settings.gradle.kts
+├── LICENSE                                    # MIT License file
 └── gradle/
 ```
 
@@ -99,7 +100,7 @@ glyphtoy/
 
 ## Contributing
 
-Contributions, bug reports, and feature requests are welcome! Feel free to open an issue or submit a pull request.
+Contributions, bug reports, and feature requests are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for details on how to get started.
 
 1. Fork the repository
 2. Create your feature branch (`git checkout -b feature/my-new-feature`)
@@ -111,4 +112,4 @@ Contributions, bug reports, and feature requests are welcome! Feel free to open 
 
 ## License
 
-*(No root `LICENSE` file is currently present in the repository. Please consult the repository owner for licensing terms prior to commercial distribution).*
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.

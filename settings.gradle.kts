@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "glyph toy"
+rootProject.name = "glyphtoy"
 include(":app")
