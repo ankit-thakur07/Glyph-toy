@@ -1,15 +1,56 @@
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Gradle and build outputs
+.gradle/
+build/
+app/build/
+**/build/
+out/
+
+# Kotlin cache
+.kotlin/
+
+# Local configuration files
+local.properties
+
+# Signing material
+*.keystore
+*.jks
+*.p12
+*.pem
+*.pk8
+*.crt
+
+# IDE - Android Studio / IntelliJ IDEA
+.idea/caches/
+.idea/libraries/
+.idea/modules/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/deploymentTargetSelector.xml
+.idea/shelf/
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries/
 *.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
+
+# Caches and native build outputs
 .externalNativeBuild
 .cxx
-local.properties
+captures/
+.navigation/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
