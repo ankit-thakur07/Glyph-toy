@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Wattage Indicator</string>
+    <string name="toy_name">Wattage Indicator</string>
+    <string name="toy_summary">Shows real-time charging wattage on Glyph Matrix when plugged in</string>
+</resources>
